@@ -1,0 +1,25 @@
+# Nothing but code: no sound, pictures, models, logs, data or settings.
+*.wav
+*.mp3
+*.ogg
+*.flac
+*.pcm
+*.npy
+*.npz
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.onnx
+*.tflite
+*.jsonl
+*.log
+*.env
+*.key
+*.pem
+*token*
+*secret*
+pronounce.json
+lines/
+__pycache__/
+*.pyc

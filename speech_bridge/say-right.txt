@@ -1,0 +1,6 @@
+# word or phrase = what the voice gets
+# Whole words, any case; "s" and "'s" at the end go along. A phrase gives the context.
+colonel = kernel
+yacht = yot
+wind the = wined the
+bass guitar = base guitar
